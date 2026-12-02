@@ -82,9 +82,9 @@ play-assets/
     └── 04-settings.png
 ```
 
-`docs/privacy-policy.html` is a self-contained policy page to host with GitHub
-Pages (publish from the `/docs` folder). Its contact email is
-`b62790497@gmail.com`; update it there and in `play-assets/listing.md` if it
+`docs/privacy-policy.html` is a self-contained policy page hosted at
+<https://debashis-1987.github.io/spendly/privacy-policy.html>. Its contact email
+is `b62790497@gmail.com`; update it there and in `play-assets/listing.md` if it
 changes. The screenshots use demo data captured from the app.
 
 ## Versioning

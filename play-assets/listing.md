@@ -60,8 +60,7 @@ Upload screenshots in order: Home, Insights, Add expense, Settings.
 - Developer name: `[Your developer name]`
 - Support email: `b62790497@gmail.com`
 - Website (optional): `[https://your-site.example]`
-- Privacy policy URL: `[https://YOUR-GITHUB-USERNAME.github.io/REPO/privacy-policy.html]`
-  (host `docs/privacy-policy.html` with GitHub Pages)
+- Privacy policy URL: `https://debashis-1987.github.io/spendly/privacy-policy.html`
 
 ## App content answers
 

@@ -25,12 +25,11 @@ app and composed on a branded 9:16 canvas.
 
 ## Privacy policy
 
-`docs/privacy-policy.html` is a self-contained policy page. Push the repository
-to GitHub, then enable Pages with the `/docs` folder as the source. The URL
-becomes:
+`docs/privacy-policy.html` is a self-contained policy page hosted on GitHub
+Pages:
 
 ```
-https://YOUR-GITHUB-USERNAME.github.io/REPO/privacy-policy.html
+https://debashis-1987.github.io/spendly/privacy-policy.html
 ```
 
 ## Before uploading
