@@ -83,9 +83,9 @@ play-assets/
 ```
 
 `docs/privacy-policy.html` is a self-contained policy page to host with GitHub
-Pages (publish from the `/docs` folder). Replace the placeholder email in that
-file and in `play-assets/listing.md` before going live. The screenshots use
-demo data captured from the app.
+Pages (publish from the `/docs` folder). Its contact email is
+`b62790497@gmail.com`; update it there and in `play-assets/listing.md` if it
+changes. The screenshots use demo data captured from the app.
 
 ## Versioning
 

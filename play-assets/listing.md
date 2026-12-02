@@ -58,10 +58,10 @@ Upload screenshots in order: Home, Insights, Add expense, Settings.
 ## Contact details
 
 - Developer name: `[Your developer name]`
-- Support email: `[your-email@example.com]`
+- Support email: `b62790497@gmail.com`
 - Website (optional): `[https://your-site.example]`
 - Privacy policy URL: `[https://YOUR-GITHUB-USERNAME.github.io/REPO/privacy-policy.html]`
-  (host `docs/privacy-policy.html` with GitHub Pages; replace the email placeholder first)
+  (host `docs/privacy-policy.html` with GitHub Pages)
 
 ## App content answers
 
@@ -89,7 +89,7 @@ category breakdowns, and currency options.
 
 ## Release checklist
 
-1. Replace the email placeholder in `docs/privacy-policy.html` and publish it.
+1. Publish `docs/privacy-policy.html` (GitHub Pages) and use its URL here.
 2. Confirm the package name `com.debas.spendly` is the final one.
 3. Create the app in Play Console, enroll in Play App Signing, upload
    `app/build/outputs/bundle/release/app-release.aab` to Internal testing.
