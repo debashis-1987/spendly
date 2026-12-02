@@ -1,7 +1,6 @@
 # Play Store listing — Spendly
 
-Everything Play Console asks for, in one place. Replace the bracketed placeholders
-before publishing.
+Everything Play Console asks for, in one place. Ready to paste.
 
 ## Store listing
 
@@ -57,9 +56,9 @@ Upload screenshots in order: Home, Insights, Add expense, Settings.
 
 ## Contact details
 
-- Developer name: `[Your developer name]`
+- Developer name: `Debashis Chakraborty`
 - Support email: `b62790497@gmail.com`
-- Website (optional): `[https://your-site.example]`
+- Website: `https://debashis-1987.github.io/spendly/`
 - Privacy policy URL: `https://debashis-1987.github.io/spendly/privacy-policy.html`
 
 ## App content answers

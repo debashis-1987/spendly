@@ -2,6 +2,8 @@
 
 An offline-first Android expense tracker built with Kotlin and Jetpack Compose.
 
+Website: <https://debashis-1987.github.io/spendly/> · Privacy policy: <https://debashis-1987.github.io/spendly/privacy-policy.html>
+
 ## Features
 
 - Log expenses with amount, category, date, and an optional note
@@ -86,6 +88,20 @@ play-assets/
 <https://debashis-1987.github.io/spendly/privacy-policy.html>. Its contact email
 is `b62790497@gmail.com`; update it there and in `play-assets/listing.md` if it
 changes. The screenshots use demo data captured from the app.
+
+## Website
+
+The product site lives in `docs/` and is served by GitHub Pages:
+
+```
+docs/
+├── index.html            # Landing page
+├── privacy-policy.html   # Privacy policy
+└── assets/               # Icon, social image, raw app screenshots
+```
+
+Push to `master` and Pages redeploys from the `/docs` folder automatically.
+The site has no external dependencies; fonts, styles, and scripts are local.
 
 ## Versioning
 

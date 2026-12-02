@@ -4,6 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Spendly — Privacy Policy</title>
+<meta name="description" content="How Spendly, an offline expense tracker for Android, handles your information: nothing leaves your device.">
+<meta name="theme-color" content="#052B27">
+<link rel="canonical" href="https://debashis-1987.github.io/spendly/privacy-policy.html">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/icon-512.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Spendly — Privacy Policy">
+<meta property="og:description" content="Spendly does not collect, transmit, sell, or share your personal data.">
+<meta property="og:url" content="https://debashis-1987.github.io/spendly/privacy-policy.html">
+<meta property="og:image" content="https://debashis-1987.github.io/spendly/assets/og-image.png">
 <style>
   :root { color-scheme: light dark; }
   * { box-sizing: border-box; }
@@ -16,7 +26,10 @@
       #F7FAF8;
   }
   .wrap { max-width: 760px; margin: 0 auto; }
-  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 30px; }
+  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 30px; text-decoration: none; color: inherit; }
+  .brand:hover .brand-name { color: #0F766E; }
+  .back-link { display: inline-flex; margin-top: 22px; color: #0F766E; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .back-link:hover { text-decoration: underline; }
   .mark {
     width: 46px; height: 46px; border-radius: 13px;
     background: linear-gradient(145deg, #26B7A7, #0F766E);
@@ -50,12 +63,13 @@
     .updated, .footer { color: #93A7A2; }
     .callout { background: #10332D; border-color: #1E4B43; color: #BDF3E8; }
     a { color: #53DBC9; }
+    .brand:hover .brand-name, .back-link { color: #53DBC9; }
   }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="brand">
+  <a class="brand" href="./" aria-label="Spendly home">
     <div class="mark">
       <svg viewBox="0 0 512 512" aria-hidden="true">
         <rect x="112" y="158" width="288" height="188" rx="38" fill="#F6FFFC"/>
@@ -64,7 +78,7 @@
       </svg>
     </div>
     <div class="brand-name">Spendly</div>
-  </div>
+  </a>
 
   <main class="card">
     <h1>Privacy Policy</h1>
@@ -74,8 +88,9 @@
 
     <p>
       This Privacy Policy explains how <strong>Spendly</strong> (package name
-      <strong>com.debas.spendly</strong>), an offline expense-tracking app, handles information.
-      By using Spendly, you agree to this policy.
+      <strong>com.debas.spendly</strong>), an offline expense-tracking app developed by
+      <strong>Debashis Chakraborty</strong>, handles information. By using Spendly, you agree
+      to this policy.
     </p>
 
     <h2>Information you enter</h2>
@@ -127,12 +142,17 @@
 
     <h2>Contact</h2>
     <p>
-      Questions about this policy can be sent to
-      <a href="mailto:b62790497@gmail.com">b62790497@gmail.com</a>.
+      Spendly is developed and operated by Debashis Chakraborty. Questions about this policy
+      can be sent to <a href="mailto:b62790497@gmail.com">b62790497@gmail.com</a>.
     </p>
+
+    <a class="back-link" href="./">← Back to Spendly</a>
   </main>
 
-  <div class="footer">Spendly · com.debas.spendly · Last updated 2 December 2026</div>
+  <div class="footer">
+    Spendly · com.debas.spendly · Developed by Debashis Chakraborty<br>
+    <a href="./">Home</a> · <a href="mailto:b62790497@gmail.com">Email</a> · Last updated 2 December 2026
+  </div>
 </div>
 </body>
 </html>

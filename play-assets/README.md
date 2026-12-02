@@ -15,7 +15,8 @@ play-assets/
 ```
 
 The screenshots use demo data (December 2026, ₹20,000 budget) captured from the
-app and composed on a branded 9:16 canvas.
+app and composed on a branded 9:16 canvas. They are also used on the product
+site at <https://debashis-1987.github.io/spendly/>.
 
 ## Upload order
 
